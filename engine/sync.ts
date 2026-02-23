@@ -55,7 +55,7 @@ export class SyncConcept {
         new Map();
     public Action;
     public logging = Logging.TRACE;
-    public boundActions: Map<Function, InstrumentedAction> = new Map();
+
     constructor(actionConcept: ActionConcept = new ActionConcept()) {
         this.Action = actionConcept;
     }
@@ -271,7 +271,7 @@ export class SyncConcept {
     instrumentConcept<T extends object>(concept: T) {
         const Action = this.Action;
         const synchronize = this.synchronize.bind(this);
-        const boundActions = this.boundActions;
+        const boundActions = new Map<Function, InstrumentedAction>();
         return new Proxy(concept, {
             get(target, prop, receiver) {
                 const value = Reflect.get(target, prop, receiver);

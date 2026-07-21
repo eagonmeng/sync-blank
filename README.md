@@ -269,13 +269,3 @@ import { Logging } from "./engine/mod.ts";
 // Sync.logging = Logging.TRACE;   // summary of actions
 // Sync.logging = Logging.VERBOSE; // detailed provenance
 ```
-
-### License
-
-Copyright (c) MIT CSAIL. All rights reserved.
-
-This project is licensed under the Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International.
-
-- SPDX: CC-BY-NC-SA-4.0
-- https://creativecommons.org/licenses/by-nc-sa/4.0/
